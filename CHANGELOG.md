@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## [5.18.17] - 2026-12-01
+
+### Changed
+
+- `alexapy` updated to 1.40.0.
+
 ## [5.18.16] - 2026-11-30
 
 ### Changed
