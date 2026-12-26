@@ -18,7 +18,7 @@
     "authcaptureproxy"
   ],
   "requirements": [
-    "alexapy==1.40.3",
+    "alexapy==1.41.0",
     "wrapt>=1.14.0",
     "dictor>=0.1.12,<0.2"
   ],
