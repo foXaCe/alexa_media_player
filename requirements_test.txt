@@ -10,7 +10,7 @@ requests>=2.33.0
 # Test framework
 homeassistant>=2025.2.0
 pytest-homeassistant-custom-component>=0.13.107
-habluetooth<10  # 10.x drops recover_adapter, still patched by the test plugin
+habluetooth<11  # 10.x drops recover_adapter, still patched by the test plugin
 pytest>6.2.2
 pytest-cov
 pytest-timeout
